@@ -1,0 +1,12 @@
+numpy
+pandas
+torch
+torchvision
+matplotlib
+seaborn
+pyyaml
+ipykernel
+tqdm
+psutil
+scikit-learn
+bayesian-optimization
