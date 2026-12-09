@@ -23,6 +23,7 @@ The objective of this assignment was to experiment with autoML methods, namely a
 │   ├── non_standard_bo_trajectory.png
 │   └── non_standard_ga_population_trajectory.png
 └── src
+    ├── val_definitions.md # Defintions of the validation tests.
     ├── bo_search.py
     ├── data_cleaning.py
     ├── genetic_algorithm.py
